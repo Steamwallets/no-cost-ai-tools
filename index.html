@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Бесплатные нейросети — база знаний 2026</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,sans-serif;background:linear-gradient(140deg,#0d0b1a 0%,#1a1640 40%,#0f0c29 100%);color:#d8d8ee;min-height:100vh;line-height:1.7}
+.wrap{max-width:960px;margin:0 auto;padding:30px 20px 60px}
+h1{font-size:2.1rem;font-weight:800;background:linear-gradient(135deg,#f093fb,#f5576c,#4facfe);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:4px;line-height:1.2}
+.subtitle{color:#8888b0;font-size:1rem;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.06)}
+h2.part{font-size:1.15rem;font-weight:700;color:#f0d6a0;margin:36px 0 16px;padding:12px 20px;background:rgba(255,255,255,.03);border-radius:12px;border-left:4px solid #f5576c;text-transform:uppercase;letter-spacing:1.5px}
+h3{font-size:1.05rem;font-weight:700;color:#c8b8ee;margin:32px 0 8px;padding:0 0 6px;border-bottom:1px solid rgba(255,255,255,.06);text-transform:uppercase;letter-spacing:.8px}
+.service-card{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);border-radius:16px;margin:20px 0;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.service-card:hover{border-color:rgba(79,172,254,.2);box-shadow:0 4px 30px rgba(79,172,254,.05)}
+.service-card.extra{border-left:3px solid rgba(243,156,18,.3)}
+.card-header{display:flex;align-items:center;gap:12px;padding:14px 20px;background:rgba(255,255,255,.02);border-bottom:1px solid rgba(255,255,255,.04)}
+.card-num{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#4facfe,#f093fb);color:#fff;font-size:.85rem;font-weight:700;flex-shrink:0}
+.card-name{font-size:1.1rem;font-weight:700;color:#e0e0f0}
+.card-body{padding:12px 20px 16px}
+.card-body p{margin:5px 0;color:#c8c8dd}
+.card-body ul{margin:3px 0 8px;padding-left:20px}
+.card-body li{margin:2px 0;color:#c8c8dd;list-style:disc}
+h4.pros{color:#5ddb8a;font-size:.95rem;font-weight:600;margin:10px 0 4px;padding-left:0}
+h4.pros:before{content:"+  ";font-weight:800}
+h4.cons{color:#f5576c;font-size:.95rem;font-weight:600;margin:10px 0 4px;padding-left:0}
+h4.cons:before{content:"-  ";font-weight:800}
+h4.limits{color:#7ec8f0;font-size:.85rem;font-weight:600;margin:10px 0 4px;text-transform:uppercase;letter-spacing:.5px;opacity:.8}
+.meta{font-size:.85rem;color:#8888b0;font-style:italic;margin:10px 0 0;padding:8px 12px;background:rgba(255,255,255,.02);border-radius:8px;border-left:3px solid rgba(255,255,255,.08)}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:20px;margin:1px 2px;text-transform:uppercase;letter-spacing:.4px;vertical-align:middle}
+.tag-yes{background:rgba(245,87,108,.15);color:#ff7a8a;border:1px solid rgba(245,87,108,.25)}
+.tag-no{background:rgba(46,204,113,.12);color:#5ddb8a;border:1px solid rgba(46,204,113,.2)}
+.tag-part{background:rgba(243,156,18,.12);color:#f0c050;border:1px solid rgba(243,156,18,.2)}
+.tag-vpn{background:rgba(155,89,182,.1);color:#bb86fc;border:1px solid rgba(155,89,182,.15)}
+.tag-vpn-yes{background:rgba(245,87,108,.1);color:#ff6b7a;border:1px solid rgba(245,87,108,.15)}
+.table-wrap{overflow-x:auto;margin:12px 0 20px;border-radius:12px;border:1px solid rgba(255,255,255,.06)}
+table{width:100%;border-collapse:collapse;font-size:.85rem;background:rgba(255,255,255,.015)}
+th{background:rgba(79,172,254,.12);color:#a8c8ee;font-weight:600;padding:9px 11px;text-align:left;border-bottom:2px solid rgba(79,172,254,.15)}
+td{padding:7px 11px;border-bottom:1px solid rgba(255,255,255,.03);color:#b0b0cc}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(255,255,255,.025)}
+a{color:#7ec8f0;text-decoration:none;transition:color .2s}
+a:hover{color:#f093fb;text-decoration:underline}
+.note{margin:30px 0;padding:18px 22px;background:linear-gradient(135deg,rgba(245,87,108,.06),rgba(79,172,254,.06));border-radius:12px;border:1px solid rgba(255,255,255,.06)}
+.note p{margin:4px 0;color:#d0d0e0}
+@media(max-width:640px){h1{font-size:1.4rem}.wrap{padding:14px 10px 40px}h2.part{font-size:.95rem;padding:10px 14px}.card-body{padding:10px 14px 14px}.card-header{padding:12px 14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Бесплатные нейросети: полный разбор с лимитами, плюсами и минусами</h1>
+<p class="subtitle">Даты обрезания знаний указаны в карточках — все ссылки кликабельны</p>
+
+<h3>БЕСПЛАТНЫЕ НЕЙРОСЕТИ: ПОЛНЫЙ РАЗБОР С ЛИМИТАМИ, ПЛЮСАМИ И МИНУСАМИ (ДАННЫЕ НА ИЮЛЬ 2026)</h3>
+<p>Я собрал те инструменты, которыми пользуюсь сам, и расписал их честно: что дают бесплатно, где подвох, а где действительно щедро. У каждого сервиса отметил, нужна ли регистрация — это первое, о чём обычно спрашивают. Ссылки кликабельны, на каждом сервисе можно уточнить свежие цифры.</p>
+<p>За последний год рынок сильно перетасовался: у OpenAI линейка доросла до GPT‑5.5 (плюс более лёгкие GPT‑5.4 mini/nano и GPT‑5.3 Codex), Anthropic выпустила Claude Sonnet 5, Claude Opus 4.7/4.8 и экспериментальную Claude Fable 5, Google дошёл до Gemini 3.5 Flash и Gemini 3.1 Pro, DeepSeek представил V4 Pro/Flash с контекстом в 1 млн токенов, xAI — Grok 4.3, а Kimi — K2.6/K2.7. Важная оговорка: топовые версии моделей в бесплатных чатах почти всегда отстают от того, что показывают лидерборды, — бесплатно обычно дают предыдущее поколение или облегчённую версию. Появилось и много агрегаторов, которые дают доступ к сильным моделям вообще без регистрации. Поэтому в этот раз я разбил статью на две большие части:</p>
+<ul><li>Без регистрации — зашёл и пользуешься, ничего не создавая. Именно здесь за год произошёл прорыв: агрегаторы и «песочницы» типа LMArena раздают десятки моделей бесплатно.</li>
+<li>С регистрацией — нужен аккаунт (или хотя бы вход), но зато лимиты выше и функций больше.</li>
+</ul><h2 class="part">ЧАСТЬ 1. БЕЗ РЕГИСТРАЦИИ</h2>
+<p>Сюда попали сервисы, где можно начать работать сразу. Формально у некоторых из них есть опциональный вход (он поднимает лимиты), но базовый функционал доступен без аккаунта.</p>
+<h3>ТЕКСТ И ЧАТ</h3>
+<div class="service-card"><div class="card-header"><span class="card-num">1</span><span class="card-name">LMArena</span></div>
+<div class="card-body"><p>🔗 lmarena.ai (<a href="https://lmarena.ai" target="_blank" rel="noopener">https://lmarena.ai</a>)</p>
+<p><span class="tag tag-no">Не нужна</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>40+ моделей одновременно (можно ставить их «дуэлью» бок о бок).</li>
+<li>Практически безлимитно.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Огромный выбор: от GPT‑5.5 и Gemini 3.5 до open-source моделей — всё в одном окне.</li>
+<li>Режим сравнения двух моделей вслепую — удобно выбирать лучшую под задачу.</li>
+<li>Не нужен ни аккаунт, ни VPN.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Интерфейс исследовательский, не заточен под ежедневную работу.</li>
+<li>Нет истории диалогов и сохранения проектов.</li>
+<li>Конкретную модель иногда «прячут» за режимом случайного выбора.</li>
+</ul><div class="meta">База знаний: зависит от выбранной модели (см. карточки ниже)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">2</span><span class="card-name">Copilot (Microsoft)</span></div>
+<div class="card-body"><p>🔗 copilot.microsoft.com (<a href="https://copilot.microsoft.com" target="_blank" rel="noopener">https://copilot.microsoft.com</a>)</p>
+<p><span class="tag tag-part">Базово не нужна</span>.(для расширенных функций и групповых чатов — вход в аккаунт Microsoft). <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Модель GPT‑5.1 без входа; с аккаунтом — Deep Research, групповые чаты (10+ участников).</li>
+<li>Текст практически безлимитно, 1 изображение в день.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Доступ к свежей GPT‑5.1 бесплатно.</li>
+<li>Встроен в Windows, Edge и Bing.</li>
+<li>Умеет искать в интернете и приводить ссылки.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Лимит на генерацию картинок — всего 1 в день без бустов.</li>
+<li>Ответы иногда обрезаны рекламой экосистемы Microsoft.</li>
+<li>Часть фич доступна только после входа.</li>
+</ul><div class="meta">База знаний: октябрь 2023 (GPT-4o, бесплатный тариф)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">3</span><span class="card-name">Gemini (без входа)</span></div>
+<div class="card-body"><p>🔗 gemini.google.com (<a href="https://gemini.google.com" target="_blank" rel="noopener">https://gemini.google.com</a>)</p>
+<p><span class="tag tag-part">Вход не обязателен</span>. но большинство функций требует Google-аккаунт (см. также раздел «С регистрацией»).</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Быстрая модель Gemini 2.5 Fast без входа.</li>
+<li>Примерно 32 000 токенов, 5–10 промптов в день, без генерации изображений/аудио.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Очень быстрый ответ.</li>
+<li>От Google, интеграция с поиском.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Без входа лимиты жёсткие.</li>
+<li>Нет мультимодальности в анонимном режиме.</li>
+</ul><div class="meta">База знаний: январь 2025 (Gemini 2.5 Fast)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">4</span><span class="card-name">Mistral Le Chat</span></div>
+<div class="card-body"><p>🔗 chat.mistral.ai (<a href="https://chat.mistral.ai" target="_blank" rel="noopener">https://chat.mistral.ai</a>)</p>
+<p><span class="tag tag-part">Без регистрации</span>.глубокой настройки; для полноценной работы удобнее войти. VPN не нужен.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Модель Le Chat (последняя версия Mistral Large).</li>
+<li>~10 сообщений, сброс каждые 24 часа.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Европейский сервис, приличная приватность.</li>
+<li>Быстрый и лаконичный.</li>
+<li>Хорош для коротких задач и кода.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Суточный лимит сообщений маленький.</li>
+<li>Меньше знает о свежих событиях, чем гиганты.</li>
+</ul><div class="meta">База знаний: октябрь 2024 (Mistral Large 3)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">5</span><span class="card-name">Perplexity</span></div>
+<div class="card-body"><p>🔗 perplexity.ai (<a href="https://perplexity.ai" target="_blank" rel="noopener">https://perplexity.ai</a>)</p>
+<p>Регистрация: базовый поиск без входа; Pro-функции и история — с аккаунтом.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Быстрые обычные поиски — безлимитно; 3 Pro-поиска в день.</li>
+<li>До 5 уточняющих вопросов каждые 4 часа, 3 загрузки файлов в день.</li>
+<li>Под капотом GPT‑4.1, Claude Sonnet 4 и др. (набор моделей периодически обновляют).</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Ответы со ссылками на источники — почти научная точность.</li>
+<li>Отлично для ресёрча и фактчекинга.</li>
+<li>Есть доступ к топовым моделям.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Pro-поиски быстро кончаются (3 в день).</li>
+<li>Не для длинных творческих текстов.</li>
+</ul><div class="meta">База знаний: real-time (поиск в интернете)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">6</span><span class="card-name">Grok (xAI)</span></div>
+<div class="card-body"><p>🔗 grok.com (<a href="https://grok.com/chat" target="_blank" rel="noopener">https://grok.com/chat</a>)</p>
+<p>Регистрация: базовый доступ без аккаунта; больше лимитов — со входом (через X/аккаунт).</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>В бесплатном режиме — Grok 3 (более свежие Grok 4.x доступны в основном платно/в X Premium).</li>
+<li>3 сообщения каждые 2 часа в бесплатном режиме.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Актуален по свежим событиям (доступ к ленте X).</li>
+<li>Свободный «характер», меньше цензуры.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Очень скромный лимит бесплатных сообщений.</li>
+<li>Иногда даёт спорные, «резкие» ответы.</li>
+</ul><div class="meta">База знаний: real-time (поиск через X)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">7</span><span class="card-name">ChatGPT (анонимно)</span></div>
+<div class="card-body"><p>🔗 chatgpt.com (<a href="https://chatgpt.com" target="_blank" rel="noopener">https://chatgpt.com</a>)</p>
+<p>Регистрация: можно попробовать без входа, но с сильными ограничениями (полноценно — см. раздел «С регистрацией»).</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>GPT‑3.5 и немного GPT‑4o без входа.</li>
+<li>5–10 сообщений на более сильную модель, дальше — переключение на базовую.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Самый узнаваемый интерфейс, ничего настраивать не надо.</li>
+<li>Быстрый старт «на пробу».</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Лимит на GPT‑4o без аккаунта совсем маленький.</li>
+<li>Нет истории и памяти без входа.</li>
+</ul><div class="meta">База знаний: октябрь 2023 (GPT-4o)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">8</span><span class="card-name">Kimi (Moonshot)</span></div>
+<div class="card-body"><p>🔗 kimi.com (<a href="https://kimi.com" target="_blank" rel="noopener">https://kimi.com</a>)</p>
+<p>Регистрация: базово без входа; больше квоты — с аккаунтом. Модель open-source, можно развернуть самому.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Модели K2 и K1.5 (в API и на лидербордах уже засветились K2.6/K2.7).</li>
+<li>Некоторая суточная квота, растёт после входа.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Очень большое контекстное окно, силён в длинных документах.</li>
+<li>Открытые веса — можно хостить локально.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Интерфейс на английском/китайском.</li>
+<li>Данные могут уходить на зарубежные серверы.</li>
+</ul><div class="meta">База знаний: апрель 2025 (Kimi K2.6)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">9</span><span class="card-name">Pi (Inflection)</span></div>
+<div class="card-body"><p>🔗 pi.ai (<a href="https://pi.ai" target="_blank" rel="noopener">https://pi.ai</a>)</p>
+<p><span class="tag tag-no">Не нужна</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Модель Inflection-2.5.</li>
+<li>Безлимитно.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>«Тёплый» разговорный тон, хорош как собеседник и коуч.</li>
+<li>Есть голосовой режим.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Слабее в коде и точных задачах.</li>
+<li>Не заточен под работу с файлами.</li>
+</ul><div class="meta">База знаний: не раскрывается разработчиком</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">10</span><span class="card-name">Агрегаторы open-source-моделей (g4f, Pollinations, HuggingFace-зеркала)</span></div>
+<div class="card-body"><p>🔗 g4f.dev (<a href="https://g4f.dev" target="_blank" rel="noopener">https://g4f.dev</a>), sur.pollinations.ai (<a href="https://sur.pollinations.ai" target="_blank" rel="noopener">https://sur.pollinations.ai</a>), freegpt.es (<a href="https://freegpt.es" target="_blank" rel="noopener">https://freegpt.es</a>)</p>
+<p><span class="tag tag-no">Не нужна</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Доступ к сотням моделей (openai, claude, mistral, deepseek, command-r и др.) через шлюзы.</li>
+<li>Обычно безлимитно или очень щедро (например, freegpt.es — от 50 запросов в день).</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Топовые модели без аккаунта и без оплаты.</li>
+<li>Часто есть API-совместимость (можно подключить в свои скрипты).</li>
+<li>Удобно, когда нужно быстро сравнить ответы разных моделей.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Нестабильность: шлюзы отваливаются, модели меняются без предупреждения.</li>
+<li>Приватность под вопросом — не отправляйте конфиденциальное.</li>
+<li>Официальной поддержки нет.</li>
+</ul><div class="meta">База знаний: зависит от выбранной модели</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">11</span><span class="card-name">YandexGPT (Алиса, Яндекс Браузер)</span></div>
+<div class="card-body"><p>🔗 ya.ru (<a href="https://ya.ru" target="_blank" rel="noopener">https://ya.ru</a>) (через Алису или боковую панель в Яндекс Браузере)</p>
+<p><span class="tag tag-part">Частично</span>.не нужна. Многие функции Алисы работают без входа прямо в Яндекс Браузере; для сохранения истории и части возможностей потребуется Яндекс ID. VPN не нужен.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Бесплатно и без явного ограничения по числу запросов.</li>
+<li>В Яндекс Браузере можно пересказывать страницы, генерировать текст и изображения (безлимит, но с модерацией).</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Работает без VPN, на русском, встроен в экосистему Яндекса.</li>
+<li>Простой старт: «Алиса, объясни» или «перескажи статью».</li>
+<li>Нет счётчика запросов.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Слабее западных лидеров в сложной логике и коде.</li>
+<li>Качество картинок ниже, чем у специализированных генераторов.</li>
+<li>Жёсткая привязка к продуктам Яндекса.</li>
+</ul><div class="meta">База знаний: 2025 (YandexGPT 5)</div></div></div>
+<h3>ГЕНЕРАЦИЯ ИЗОБРАЖЕНИЙ И ВИДЕО (БЕЗ РЕГИСТРАЦИИ)</h3>
+<div class="service-card"><div class="card-header"><span class="card-num">12</span><span class="card-name">Runway (Gen-4)</span></div>
+<div class="card-body"><p>🔗 runwayml.com (<a href="https://runwayml.com" target="_blank" rel="noopener">https://runwayml.com</a>)</p>
+<p>Регистрация: базовый доступ без обязательного аккаунта; для сохранения проектов — вход.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Модель Gen-4: изображения, видео, сторис.</li>
+<li>Практически безлимитно в базовом режиме.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Один из лучших бесплатных генераторов видео.</li>
+<li>Понимает сложные сценарии.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Тяжёлые ролики считаются долго.</li>
+<li>Продвинутые режимы уводят в платный тариф.</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">13</span><span class="card-name">Pollinations</span></div>
+<div class="card-body"><p>🔗 pollinations.ai (<a href="https://pollinations.ai" target="_blank" rel="noopener">https://pollinations.ai</a>)</p>
+<p><span class="tag tag-no">Не нужна</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Множество моделей изображений (flux, seedream, nanobanana и др.), а также видео (veo, seedance) через API.</li>
+<li>Безлимитно в базовом режиме, тарификация «pollen» для тяжёлых задач.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Полностью открытый API, легко встроить в бота или сайт.</li>
+<li>Много моделей на выбор, включая свежие.</li>
+<li>Без аккаунта.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Нужно немного разобраться с параметрами/API.</li>
+<li>Стабильность плавает при высокой нагрузке.</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">14</span><span class="card-name">Vheer</span></div>
+<div class="card-body"><p>🔗 vheer.com (<a href="https://vheer.com" target="_blank" rel="noopener">https://vheer.com</a>)</p>
+<p><span class="tag tag-no">Не нужна</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Собственная модель Vheer.</li>
+<li>Безлимитно, без водяного знака.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Бесплатно и без вотермарки — редкость.</li>
+<li>Простой интерфейс.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Качество ниже топовых платных генераторов.</li>
+<li>Мало тонких настроек.</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">15</span><span class="card-name">Kandinsky (Сбер)</span></div>
+<div class="card-body"><p>🔗 fusionbrain.ai (<a href="https://fusionbrain.ai" target="_blank" rel="noopener">https://fusionbrain.ai</a>)</p>
+<p><span class="tag tag-part">Частично</span>. Веб-интерфейс FusionBrain даёт сгенерировать несколько картинок без входа, для снятия ограничений — авторизация (Сбер ID). Есть Telegram-бот. VPN не нужен.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Генерация изображений без жёстких ограничений, с разумной очередью.</li>
+<li>Стикеры, анимации, короткие видео.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Бесплатно, по-русски, хорошо понимает русские описания.</li>
+<li>Несколько режимов и версий модели.</li>
+<li>Есть Telegram-бот и удобный веб-интерфейс.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Качество уступает топовым западным моделям, иногда страдает анатомия.</li>
+<li>Стиль бывает непредсказуем.</li>
+<li>В пиковые часы генерация замедляется.</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<h3>ГОЛОС И МУЗЫКА (БЕЗ РЕГИСТРАЦИИ)</h3>
+<div class="service-card"><div class="card-header"><span class="card-num">16</span><span class="card-name">TTS-сервисы (ttsmp3, voicegenerator, FakeYou)</span></div>
+<div class="card-body"><p>🔗 ttsmp3.com (<a href="https://ttsmp3.com" target="_blank" rel="noopener">https://ttsmp3.com</a>), voicegenerator.io (<a href="https://voicegenerator.io" target="_blank" rel="noopener">https://voicegenerator.io</a>), fakeyou.com (<a href="https://fakeyou.com" target="_blank" rel="noopener">https://fakeyou.com</a>)</p>
+<p><span class="tag tag-no">Не нужна</span>.для базовой озвучки. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Голоса Google/Microsoft, а также community-модели.</li>
+<li>Короткие клипы, суточные лимиты, очередь на FakeYou.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Быстро озвучить текст без установки софта.</li>
+<li>FakeYou — голоса персонажей и знаменитостей.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Ограничение по длине фрагмента.</li>
+<li>Качество и очередь зависят от нагрузки.</li>
+</ul><div class="meta">База знаний: генеративные модели (голос), база знаний не применима</div></div></div>
+<h2 class="part">ЧАСТЬ 2. С РЕГИСТРАЦИЕЙ</h2>
+<p>Здесь нужен аккаунт (или вход), но взамен — выше лимиты, история диалогов, доступ к топовым моделям и мультимодальность.</p>
+<h3>ТЕКСТОВЫЕ И УНИВЕРСАЛЬНЫЕ НЕЙРОСЕТИ</h3>
+<div class="service-card"><div class="card-header"><span class="card-num">17</span><span class="card-name">ChatGPT</span></div>
+<div class="card-body"><p>🔗 chatgpt.com (<a href="https://chatgpt.com" target="_blank" rel="noopener">https://chatgpt.com</a>)</p>
+<p><span class="tag tag-yes">Нужна (аккаунт OpenAI)</span>. Для регистрации обычно требуется зарубежный номер телефона, но есть обходные пути.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Практически неограниченные запросы к младшей модели (GPT‑5.4 mini/nano класса).</li>
+<li>Ограниченное число запросов к более сильной модели (GPT‑5.x) — число плавает под нагрузку.</li>
+<li>Загрузка файлов, картинок, голосовой ввод.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Универсальность: текст, анализ данных, код, работа с PDF и изображениями.</li>
+<li>Удобное мобильное приложение с голосовым вводом.</li>
+<li>Даже на бесплатном тарифе дают пробовать новые фичи.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>В часы пик — очереди и задержки.</li>
+<li>Лимит на флагманскую модель маловат для интенсивной работы.</li>
+<li>Требует зарубежного номера для регистрации (есть обходные пути).</li>
+</ul><div class="meta">База знаний: декабрь 2025 (GPT-5.5)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">18</span><span class="card-name">Claude</span></div>
+<div class="card-body"><p>🔗 claude.ai (<a href="https://claude.ai" target="_blank" rel="noopener">https://claude.ai</a>)</p>
+<p><span class="tag tag-yes">Нужна (аккаунт Anthropic)</span>. <span class="tag tag-vpn tag-vpn-yes">VPN нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>На бесплатном тарифе — Claude Sonnet 4.5 и Haiku 4.5 (Sonnet 5 и Opus 4.7/4.8 доступны в основном платно).</li>
+<li>Лимит зависит от нагрузки, сбрасывается примерно каждые 5 часов.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Огромное контекстное окно — можно загрузить книгу и работать по ней.</li>
+<li>Аккуратен с фактами, меньше галлюцинирует.</li>
+<li>Один из лучших для длинных технических документов и кода.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>В России почти всегда нужен VPN.</li>
+<li>Лимит может резко упасть при высокой нагрузке.</li>
+<li>Интерфейс проще, чем у ChatGPT.</li>
+</ul><div class="meta">База знаний: январь 2026 (Claude Sonnet 5)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">19</span><span class="card-name">Gemini (Google)</span></div>
+<div class="card-body"><p>🔗 gemini.google.com (<a href="https://gemini.google.com" target="_blank" rel="noopener">https://gemini.google.com</a>)</p>
+<p><span class="tag tag-yes">Нужна (Google-аккаунт, желательно иностранный)</span>. <span class="tag tag-vpn tag-vpn-yes">VPN нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Модели Gemini 3 Fast и Gemini 3 Thinking, а также Gemini 3 Nano Banana для изображений.</li>
+<li>~128 000 токенов, до 100 изображений в день, 5 отчётов в месяц (fast), 20 аудиообзоров в день, загрузка до 10 файлов (до 100 МБ, видео до 2 ГБ).</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Мощная мультимодальность: текст, картинки, аудио, видео.</li>
+<li>Интеграция с Google Диском и YouTube.</li>
+<li>Очень быстрый, щедрые лимиты на картинки.</li>
+<li>Nano Banana хорошо справляется с генерацией и правкой изображений.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Нужен иностранный Google-аккаунт или VPN.</li>
+<li>Иногда поверхностен в сложной логике.</li>
+<li>Топовые режимы (thinking, отчёты) ограничены по числу.</li>
+</ul><div class="meta">База знаний: январь 2025 (Gemini 3.x; real-time через Search Grounding)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">20</span><span class="card-name">DeepSeek</span></div>
+<div class="card-body"><p>🔗 chat.deepseek.com (<a href="https://chat.deepseek.com" target="_blank" rel="noopener">https://chat.deepseek.com</a>)</p>
+<p><span class="tag tag-yes">Нужна (можно через Google или почту)</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>В бесплатном чате — DeepSeek V3.2, R1 и Coder V2 (в API и на лидербордах уже есть V4 Pro/Flash с контекстом до 1 млн токенов).</li>
+<li>Порядка 20–30 тыс. токенов на сессию (для бесплатного пользования).</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Очень сильная логика и «рассуждения», уровень платных флагманов.</li>
+<li>Отлично пишет и рефакторит код.</li>
+<li>Открытые веса — можно развернуть локально.</li>
+<li>У старших версий очень большое контекстное окно.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Политическая предвзятость в некоторых темах.</li>
+<li>Данные идут на серверы в Китай (подходит не всем).</li>
+<li>В часы пик бывает медленным.</li>
+</ul><div class="meta">База знаний: апрель 2026 (DeepSeek V4 Pro, неофициально)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">21</span><span class="card-name">Poe</span></div>
+<div class="card-body"><p>🔗 poe.com (<a href="https://poe.com" target="_blank" rel="noopener">https://poe.com</a>)</p>
+<p><span class="tag tag-yes">Нужна (email/соцсети)</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Десятки моделей в одном интерфейсе (GPT‑5.x, Claude Sonnet/Opus, Gemini 3, Llama 4 и др.).</li>
+<li>~3000 токенов в сутки на бесплатном тарифе (сброс раз в 24 ч).</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Всё в одном окне, удобно переключаться между моделями.</li>
+<li>Есть готовые боты сообщества.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Суточный лимит токенов очень скромный.</li>
+<li>Топовые модели быстро «съедают» квоту.</li>
+</ul><div class="meta">База знаний: зависит от выбранной модели</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">22</span><span class="card-name">LobeChat</span></div>
+<div class="card-body"><p>🔗 lobechat.com (<a href="https://lobechat.com" target="_blank" rel="noopener">https://lobechat.com</a>)</p>
+<p><span class="tag tag-yes">Нужна</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Большой набор моделей: Gemini 2.5 Pro/Flash, DeepSeek Chat/Reasoner, Kimi K2, GPT‑4.1/4o, Claude Sonnet 4 / Opus 4 и др.</li>
+<li>500 000 токенов бесплатно, сброс каждые 30 дней.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Очень широкий выбор топовых моделей на одном балансе.</li>
+<li>Приятный современный интерфейс, плагины.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Месячный лимит токенов кончается при активной работе.</li>
+<li>Требуется разобраться в настройках.</li>
+</ul><div class="meta">База знаний: зависит от выбранной модели</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">23</span><span class="card-name">GigaChat (Сбер)</span></div>
+<div class="card-body"><p>🔗 gigachat.ai (<a href="https://gigachat.ai" target="_blank" rel="noopener">https://gigachat.ai</a>)</p>
+<p><span class="tag tag-yes">Нужна (Сбер ID / номер телефона)</span>. VPN и зарубежные аккаунты не требуются.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Безлимитные текстовые запросы.</li>
+<li>Генерация изображений (встроенный Kandinsky) — несколько десятков в день.</li>
+<li>Сбер регулярно обновляет модель (актуальную версию смотрите в интерфейсе).</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Полностью на русском, без VPN и зарубежных аккаунтов.</li>
+<li>Генерит картинки прямо в диалоге.</li>
+<li>Заявляет, что не использует данные для дообучения в коммерческих целях.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Качество рассуждений уступает мировым лидерам.</li>
+<li>Интерфейс местами перегружен.</li>
+<li>Картиночный лимит маловат для дизайнера.</li>
+</ul><div class="meta">База знаний: не раскрывается Сбером</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">24</span><span class="card-name">Character.AI</span></div>
+<div class="card-body"><p>🔗 character.ai (<a href="https://character.ai" target="_blank" rel="noopener">https://character.ai</a>)</p>
+<p><span class="tag tag-yes">Нужна</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Собственная модель для ролевых диалогов.</li>
+<li>Безлимитно, но с очередями и рекламой.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Лучший сервис для ролевого общения и «персонажей».</li>
+<li>Огромная библиотека готовых ботов.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Медленные ответы и всплывающая реклама в пик.</li>
+<li>Не подходит для серьёзных рабочих задач.</li>
+</ul><div class="meta">База знаний: ролевая модель, база знаний не применима</div></div></div>
+<h3>ГЕНЕРАЦИЯ ИЗОБРАЖЕНИЙ И ВИДЕО (С РЕГИСТРАЦИЕЙ)</h3>
+<div class="service-card"><div class="card-header"><span class="card-num">25</span><span class="card-name">Bing Image Creator / Microsoft Designer</span></div>
+<div class="card-body"><p>🔗 bing.com/create (<a href="https://www.bing.com/images/create" target="_blank" rel="noopener">https://www.bing.com/images/create</a>), designer.microsoft.com (<a href="https://designer.microsoft.com" target="_blank" rel="noopener">https://designer.microsoft.com</a>)</p>
+<p><span class="tag tag-yes">Нужна (аккаунт Microsoft)</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Bing: модели DALL·E 3, MAI-Image-1, GPT‑4o — практически безлимитно.</li>
+<li>Designer: ~15–16 кредитов в месяц (некоммерческое использование).</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Очень высокое художественное качество.</li>
+<li>Понимает сложные промпты.</li>
+<li>Интеграция с экосистемой Microsoft.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Без бустов генерация может подтормаживать.</li>
+<li>Русский промпт понимает хуже английского.</li>
+<li>Designer ограничен по кредитам.</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">26</span><span class="card-name">Leonardo.Ai</span></div>
+<div class="card-body"><p>🔗 leonardo.ai (<a href="https://leonardo.ai" target="_blank" rel="noopener">https://leonardo.ai</a>)</p>
+<p><span class="tag tag-yes">Нужна (email или Google)</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Множество моделей: Leonardo Phoenix, Flux, Veo 3/3.1, Sora 2, Kling 2.5 и др.</li>
+<li>150 быстрых токенов в день (30–50 генераций).</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Огромный выбор моделей изображений и видео.</li>
+<li>Тонкий контроль стиля, поз, можно ставить свои модели.</li>
+<li>Хорошее комьюнити и галерея промптов.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Бесплатные токены быстро кончаются.</li>
+<li>Leonardo оставляет за собой права на ваш результат.</li>
+<li>Интерфейс на английском.</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">27</span><span class="card-name">Adobe Firefly</span></div>
+<div class="card-body"><p>🔗 firefly.adobe.com (<a href="https://firefly.adobe.com" target="_blank" rel="noopener">https://firefly.adobe.com</a>)</p>
+<p><span class="tag tag-yes">Нужна (Adobe ID)</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Firefly Image Model 5, видеомодель и pro-модели.</li>
+<li>25 кредитов единоразово на пробу.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Коммерчески «чистые» изображения (обучены на лицензионных данных).</li>
+<li>Интеграция с Photoshop и другими продуктами Adobe.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Бесплатных кредитов совсем мало.</li>
+<li>Дальше — платная подписка.</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">28</span><span class="card-name">Pika, Krea, PixVerse, Ideogram, Genmo</span></div>
+<div class="card-body"><p>🔗 pika.art (<a href="https://pika.art" target="_blank" rel="noopener">https://pika.art</a>), krea.ai (<a href="https://www.krea.ai" target="_blank" rel="noopener">https://www.krea.ai</a>), app.pixverse.ai (<a href="https://app.pixverse.ai" target="_blank" rel="noopener">https://app.pixverse.ai</a>), ideogram.ai (<a href="https://ideogram.ai" target="_blank" rel="noopener">https://ideogram.ai</a>), genmo.ai (<a href="https://www.genmo.ai" target="_blank" rel="noopener">https://www.genmo.ai</a>)</p>
+<p><span class="tag tag-yes">Нужна</span>.на каждой площадке.</p>
+<p>Лимиты (примерно)</p>
+<ul><li>Pika — 80 кредитов в месяц (5–8 роликов), с вотермаркой.</li>
+<li>Krea — 50 генераций в день, с вотермаркой.</li>
+<li>PixVerse — 50–60 видео в день (540p/750p), с вотермаркой.</li>
+<li>Ideogram — 10 кредитов в неделю (~40 изображений), с вотермаркой.</li>
+<li>Genmo — 50 кредитов в месяц, с вотермаркой.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Специализированные генераторы видео и стилизованных изображений.</li>
+<li>Ideogram отлично рисует текст на картинках.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Почти везде водяные знаки на бесплатном тарифе.</li>
+<li>Лимиты быстро кончаются.</li>
+</ul><div class="meta">База знаний: генеративные модели, база знаний не применима</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">29</span><span class="card-name">Шедеврум (Яндекс)</span></div>
+<div class="card-body"><p>🔗 shedevrum.ai (<a href="https://shedevrum.ai" target="_blank" rel="noopener">https://shedevrum.ai</a>)</p>
+<p><span class="tag tag-yes">Нужна (Яндекс ID)</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Безлимитная генерация картинок и коротких видео.</li>
+<li>Есть модерация, часть запросов блокируется.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Полностью бесплатно.</li>
+<li>Встроенная соцсеть — можно смотреть и лайкать чужие работы.</li>
+<li>Простой вход с Яндекс ID.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Модерация отсекает даже безобидные запросы.</li>
+<li>Видео короткие, качество среднее.</li>
+<li>Приложение иногда тормозит.</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<h3>ГОЛОС И МУЗЫКА (С РЕГИСТРАЦИЕЙ)</h3>
+<div class="service-card"><div class="card-header"><span class="card-num">30</span><span class="card-name">Suno и Udio</span></div>
+<div class="card-body"><p>🔗 suno.com (<a href="https://suno.com" target="_blank" rel="noopener">https://suno.com</a>), udio.com (<a href="https://www.udio.com" target="_blank" rel="noopener">https://www.udio.com</a>)</p>
+<p><span class="tag tag-yes">Нужна</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Suno v4.5 — 50 кредитов в день (~10 песен).</li>
+<li>Udio — 10 кредитов в день (3–5 песен).</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Генерируют полноценные песни с вокалом по текстовому описанию.</li>
+<li>Разные жанры и языки, включая русский.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Суточные лимиты небольшие.</li>
+<li>Коммерческое использование — обычно на платном тарифе.</li>
+</ul><div class="meta">База знаний: генеративные модели (музыка), база знаний не применима</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">31</span><span class="card-name">ElevenLabs, Stable Audio, Riffusion, Uberduck</span></div>
+<div class="card-body"><p>🔗 elevenlabs.io (<a href="https://elevenlabs.io" target="_blank" rel="noopener">https://elevenlabs.io</a>), stableaudio.com (<a href="https://stableaudio.com" target="_blank" rel="noopener">https://stableaudio.com</a>), riffusion.com (<a href="https://www.riffusion.com" target="_blank" rel="noopener">https://www.riffusion.com</a>), uberduck.ai (<a href="https://www.uberduck.ai" target="_blank" rel="noopener">https://www.uberduck.ai</a>)</p>
+<p><span class="tag tag-yes">Нужна</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>ElevenLabs — ~10 000 символов озвучки в месяц (лучший TTS на рынке).</li>
+<li>Stable Audio — короткие клипы, месячная квота.</li>
+<li>Riffusion/Uberduck — ограниченные генерации/кредиты.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>ElevenLabs — эталон реалистичной речи и клонирования голоса.</li>
+<li>Есть русские голоса.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Бесплатные лимиты быстро кончаются.</li>
+<li>Клонирование голоса — почти всегда платно.</li>
+</ul><div class="meta">База знаний: генеративные модели (голос), база знаний не применима</div></div></div>
+<h3>ПРЕЗЕНТАЦИИ И ДИЗАЙН</h3>
+<div class="service-card"><div class="card-header"><span class="card-num">32</span><span class="card-name">Gamma.app</span></div>
+<div class="card-body"><p>🔗 gamma.app (<a href="https://gamma.app" target="_blank" rel="noopener">https://gamma.app</a>)</p>
+<p><span class="tag tag-yes">Нужна (email или Google)</span>. Без VPN работает, но регистрация через зарубежные сервисы.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>400 AI-кредитов при регистрации (5–8 презентаций).</li>
+<li>После — можно редактировать созданное, но без новых AI-генераций.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Экономит часы вёрстки: текст, структура, дизайн, картинки автоматом.</li>
+<li>Экспорт в PDF/PPT, есть коллаборация.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>400 кредитов кончаются быстро.</li>
+<li>AI-дизайн иногда шаблонный.</li>
+</ul><div class="meta">База знаний: генеративная модель (презентации), база знаний не применима</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">33</span><span class="card-name">Canva AI</span></div>
+<div class="card-body"><p>🔗 canva.com (<a href="https://www.canva.com" target="_blank" rel="noopener">https://www.canva.com</a>)</p>
+<p><span class="tag tag-yes">Нужна (email, Google или Apple ID)</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Canva Free: ~50 генераций изображений в месяц (Magic Media), 100 вызовов Magic Write и др.</li>
+<li>Удаление фона, перевод, ресайз — без AI-ограничений.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Всё в одном: дизайн, фото, видео, текст.</li>
+<li>Очень удобный редактор, AI встроен органично.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Лимиты низкие для активной работы.</li>
+<li>Лучшие фичи — в Pro.</li>
+</ul><div class="meta">База знаний: генеративная модель (дизайн), база знаний не применима</div></div></div>
+<h3>ПОМОЩНИКИ ДЛЯ КОДА И IDE</h3>
+<div class="service-card"><div class="card-header"><span class="card-num">34</span><span class="card-name">GitHub Copilot (бесплатный план)</span></div>
+<div class="card-body"><p>🔗 github.com/features/copilot (<a href="https://github.com/features/copilot" target="_blank" rel="noopener">https://github.com/features/copilot</a>)</p>
+<p><span class="tag tag-yes">Нужна (аккаунт GitHub)</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>2000 автодополнений кода в месяц.</li>
+<li>50 сообщений в Copilot Chat в месяц.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Прямо в IDE (VS Code, JetBrains) дописывает строки и функции.</li>
+<li>Понимает контекст проекта.</li>
+<li>Годится для хобби и небольших проектов.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Лимиты жёсткие: 2000 автодополнений — пара дней активной разработки.</li>
+<li>Чат ограничен 50 сообщениями.</li>
+</ul><div class="meta">База знаний: зависит от модели (GPT-4o / Claude)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">35</span><span class="card-name">Kiro и Rovo Dev Agents</span></div>
+<div class="card-body"><p>🔗 kiro.dev (<a href="https://kiro.dev" target="_blank" rel="noopener">https://kiro.dev</a>), Rovo Dev Agents (<a href="https://rovodevagents-beta.atlassian.net" target="_blank" rel="noopener">https://rovodevagents-beta.atlassian.net</a>)</p>
+<p><span class="tag tag-yes">Нужна</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Kiro — Gemini 2.5 Flash/Pro в среде разработки.</li>
+<li>Rovo Dev Agents (бета) — Claude Sonnet 4 / Opus 4, до 20 млн токенов Claude‑4 Sonnet в день.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Полноценные AI-агенты в IDE: от задачи до готового кода.</li>
+<li>Очень щедрый лимит токенов у Rovo (пока идёт бета).</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Бета-статус: возможны сбои и изменения условий.</li>
+<li>Привязка к конкретным экосистемам.</li>
+</ul><div class="meta">База знаний: зависит от модели (Claude Sonnet 4)</div></div></div>
+<div class="service-card"><div class="card-header"><span class="card-num">36</span><span class="card-name">Codeium (Windsurf)</span></div>
+<div class="card-body"><p>🔗 codeium.com (<a href="https://codeium.com" target="_blank" rel="noopener">https://codeium.com</a>)</p>
+<p><span class="tag tag-yes">Нужна (email или Google)</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Бесплатный план для индивидуальных разработчиков без жёстких квот. Автодополнение и чат с контекстом — без лимита.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Реально бесплатно без подвоха.</li>
+<li>Поддержка 70+ языков.</li>
+<li>Своя IDE Windsurf и плагины.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>В сложных задачах может уступать Copilot.</li>
+<li>Нет глубокой интеграции с GitHub-экосистемой.</li>
+</ul><div class="meta">База знаний: зависит от модели</div></div></div>
+<h3>API И ПЛАТФОРМЫ ДЛЯ РАЗРАБОТЧИКОВ</h3>
+<div class="service-card"><div class="card-header"><span class="card-num">37</span><span class="card-name">Бесплатные API-шлюзы (Groq, Google AI Studio, OpenRouter, Cloudflare, Puter, Pollinations, llm7)</span></div>
+<div class="card-body"><p>🔗 console.groq.com (<a href="https://console.groq.com" target="_blank" rel="noopener">https://console.groq.com</a>), ai.google.dev (<a href="https://ai.google.dev" target="_blank" rel="noopener">https://ai.google.dev</a>), openrouter.ai (<a href="https://openrouter.ai" target="_blank" rel="noopener">https://openrouter.ai</a>), developers.cloudflare.com/workers-ai (<a href="https://developers.cloudflare.com/workers-ai" target="_blank" rel="noopener">https://developers.cloudflare.com/workers-ai</a>), developer.puter.com (<a href="https://developer.puter.com" target="_blank" rel="noopener">https://developer.puter.com</a>), pollinations.ai (<a href="https://pollinations.ai" target="_blank" rel="noopener">https://pollinations.ai</a>), llm7.io (<a href="https://llm7.io" target="_blank" rel="noopener">https://llm7.io</a>)</p>
+<p>Регистрация: для большинства нужна (ключ API); часть шлюзов (Pollinations, llm7) работает и анонимно.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Groq — ~30 запросов/мин, 40 000 токенов/мин (очень быстрый инференс).</li>
+<li>Google AI Studio — щедрый бесплатный тир для моделей Gemini 3.x.</li>
+<li>OpenRouter — единый API к десяткам моделей, есть бесплатные модели (включая новейшие).</li>
+<li>Cloudflare Workers AI — бесплатная квота на edge.</li>
+<li>llm7.io — до 150 запросов/мин, десятки моделей.</li>
+<li>Puter — доступ «по аккаунту», без жёстких лимитов на запросы.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Можно строить свои приложения и ботов бесплатно.</li>
+<li>Groq даёт рекордную скорость ответов.</li>
+<li>OpenRouter удобен для переключения моделей одной строкой.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Нужны навыки работы с API.</li>
+<li>Бесплатные квоты и модели меняются.</li>
+<li>Не для продакшена без запасного плана.</li>
+</ul><div class="meta">База знаний: зависит от выбранной модели</div></div></div>
+<h3>ДОПОЛНИТЕЛЬНЫЕ СЕРВИСЫ (НОВИНКИ ИЮЛЯ 2026)</h3>
+<p>Здесь я добавил несколько новых бесплатных сервисов, которые вышли или стали особенно популярны в последнее время. Они не вошли в основную нумерацию, но вполне заслуживают внимания.</p>
+<h3>ТЕКСТ И ЧАТ</h3>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д1</span><span class="card-name">HuggingChat</span></div>
+<div class="card-body"><p>🔗 huggingface.co/chat (<a href="https://huggingface.co/chat" target="_blank" rel="noopener">https://huggingface.co/chat</a>)</p>
+<p><span class="tag tag-no">Не нужна</span>.(можно использовать анонимно, но для сохранения диалогов нужен аккаунт HuggingFace). <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Доступ к открытым моделям: Llama 4, Mistral, Qwen, DeepSeek и др.</li>
+<li>Ограничений по количеству запросов нет, но в часы пик может быть очередь.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Полностью бесплатно, без скрытых платежей.</li>
+<li>Можно переключать модели на лету.</li>
+<li>Открытый код, приватность выше, чем у коммерческих аналогов.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Модели не всегда топовые (пропускают самые свежие платные флагманы).</li>
+<li>Интерфейс минималистичный, без дополнительных фич.</li>
+</ul><div class="meta">База знаний: зависит от выбранной открытой модели</div></div></div>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д2</span><span class="card-name">NotebookLM (Google)</span></div>
+<div class="card-body"><p>🔗 notebooklm.google.com (<a href="https://notebooklm.google.com" target="_blank" rel="noopener">https://notebooklm.google.com</a>)</p>
+<p><span class="tag tag-yes">Нужна (Google-аккаунт)</span>. <span class="tag tag-vpn tag-vpn-yes">VPN нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>До 100 источников (PDF, веб-страницы, Google Docs) на блокнот.</li>
+<li>Модель на базе Gemini 3, поддерживает ответы по загруженным документам.</li>
+<li>Ограничений по запросам практически нет.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Идеален для работы с большими документами и исследованиями.</li>
+<li>Умеет цитировать источники и давать точные ответы по контексту.</li>
+<li>Интеграция с Google Диском.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Нужен VPN и иностранный Google-аккаунт.</li>
+<li>Не подходит для творческих задач, только для фактологической работы.</li>
+</ul><div class="meta">База знаний: январь 2025 (Gemini-based)</div></div></div>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д2а</span><span class="card-name">Meta AI</span></div>
+<div class="card-body"><p>🔗 meta.ai (<a href="https://www.meta.ai" target="_blank" rel="noopener">https://www.meta.ai</a>)</p>
+<p><span class="tag tag-no">Не нужна</span>.для базового чата (для истории — вход через аккаунт Meta). <span class="tag tag-vpn tag-vpn-yes">VPN нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Модель Llama 4 (флагман Meta с открытыми весами).</li>
+<li>Практически безлимитно.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Мощная открытая модель бесплатно, без жёстких квот.</li>
+<li>Умеет генерировать изображения прямо в чате.</li>
+<li>Быстрая, хорошо держит контекст.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Из России без VPN не открывается.</li>
+<li>Русский язык знает хуже, чем англоязычные запросы.</li>
+<li>Иногда осторожничает с «неудобными» темами.</li>
+</ul><div class="meta">База знаний: август 2024 (Llama 4)</div></div></div>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д2б</span><span class="card-name">Phind</span></div>
+<div class="card-body"><p>🔗 phind.com (<a href="https://www.phind.com" target="_blank" rel="noopener">https://www.phind.com</a>)</p>
+<p><span class="tag tag-no">Не нужна</span>.для базового поиска. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Собственная модель Phind‑70B, заточенная под код и технические вопросы.</li>
+<li>Практически безлимитно.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Отвечает на технические вопросы со ссылками на источники.</li>
+<li>Хорош для отладки, поиска по документации, объяснения кода.</li>
+<li>Быстрый, «программистский» стиль ответов.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Узкая специализация: для творчества и общих тем слабоват.</li>
+<li>Интерфейс на английском.</li>
+</ul><div class="meta">База знаний: real-time (поиск по интернету)</div></div></div>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д2в</span><span class="card-name">Qwen Chat (Alibaba)</span></div>
+<div class="card-body"><p>🔗 chat.qwen.ai (<a href="https://chat.qwen.ai" target="_blank" rel="noopener">https://chat.qwen.ai</a>)</p>
+<p><span class="tag tag-yes">Нужна (можно через почту)</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Линейка моделей Qwen3 (включая варианты для кода и рассуждений).</li>
+<li>Щедрые лимиты, точных цифр Alibaba не раскрывает.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Одни из лучших открытых моделей, сильны в коде и математике.</li>
+<li>Большое контекстное окно, мультимодальность.</li>
+<li>Открытые веса — можно развернуть локально.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Интерфейс частично на английском/китайском.</li>
+<li>Данные обрабатываются на зарубежных серверах.</li>
+</ul><div class="meta">База знаний: январь 2026 (Qwen3 Max)</div></div></div>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д2г</span><span class="card-name">HuggingChat-совместимые песочницы (heck.ai, uncloseai и др.)</span></div>
+<div class="card-body"><p>🔗 heck.ai (<a href="https://heck.ai" target="_blank" rel="noopener">https://heck.ai</a>), uncloseai.com (<a href="https://uncloseai.com" target="_blank" rel="noopener">https://uncloseai.com</a>)</p>
+<p>Регистрация: чаще не нужна. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>heck.ai — DeepSeek V3/R1, Gemini 2.5 Flash, GPT‑4o‑mini, Grok 3 mini, Llama 4 Scout; ~50 запросов в день.</li>
+<li>uncloseai.com — Hermes AI, Qwen 3 Coder, TTS; безлимитно, OpenAI-совместимый API.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Несколько сильных моделей под рукой без аккаунта.</li>
+<li>У uncloseai есть готовый API — удобно для скриптов и ботов.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Нестабильны, могут менять модели без предупреждения.</li>
+<li>Приватность под вопросом — не отправляйте конфиденциальное.</li>
+</ul><div class="meta">База знаний: зависит от выбранной открытой модели</div></div></div>
+<h3>ГЕНЕРАЦИЯ ИЗОБРАЖЕНИЙ</h3>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д3</span><span class="card-name">Goblin AI</span></div>
+<div class="card-body"><p>🔗 goblin.ai (<a href="https://goblin.ai" target="_blank" rel="noopener">https://goblin.ai</a>)</p>
+<p><span class="tag tag-no">Не нужна</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Безлимитная генерация изображений (более 30 моделей: Flux, SDXL, аниме, реализм).</li>
+<li>Нет водяных знаков.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Очень простой интерфейс, быстрая генерация.</li>
+<li>Широкий выбор стилей.</li>
+<li>Отсутствие ограничений по числу картинок.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Качество уступает лучшим платным генераторам (Midjourney, DALL·E 3).</li>
+<li>Мало настроек (нет тонкой регулировки параметров).</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д4</span><span class="card-name">SeaArt.AI</span></div>
+<div class="card-body"><p>🔗 seaart.ai (<a href="https://seaart.ai" target="_blank" rel="noopener">https://seaart.ai</a>)</p>
+<p><span class="tag tag-yes">Нужна (email или Google)</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Ежедневный бонус кредитов (около 100-150), которых хватает на 20-30 генераций.</li>
+<li>Доступны модели Flux, SDXL, а также собственные модели для аниме и реализма.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Удобный редактор с масками и референсами.</li>
+<li>Хорошее сообщество и галерея промптов.</li>
+<li>Поддерживает видео и анимации.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Кредиты быстро кончаются.</li>
+<li>Водяные знаки на бесплатных генерациях (можно убрать, но платно).</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<h3>ГЕНЕРАЦИЯ ВИДЕО</h3>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д5</span><span class="card-name">Dreamina (от ByteDance)</span></div>
+<div class="card-body"><p>🔗 dreamina.com (<a href="https://dreamina.com" target="_blank" rel="noopener">https://dreamina.com</a>) или через приложение CapCut</p>
+<p><span class="tag tag-yes">Нужна (аккаунт ByteDance или через соцсети)</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>225 бесплатных токенов в день (хватает на 5-10 коротких видео).</li>
+<li>Модель Seedance — одна из сильнейших среди бесплатных видеогенераторов.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Очень щедрый дневной лимит по сравнению с конкурентами.</li>
+<li>Простота использования, хорошие результаты.</li>
+<li>Поддержка нескольких соотношений сторон.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Токены не накапливаются, сгорают каждый день.</li>
+<li>Есть водяной знак на бесплатном тарифе.</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д6</span><span class="card-name">Seedance (без входа)</span></div>
+<div class="card-body"><p>🔗 seedance.com (<a href="https://seedance.com" target="_blank" rel="noopener">https://seedance.com</a>) (или через зеркала)</p>
+<p><span class="tag tag-no">Не нужна</span>.для первого видео; для повторных запросов требуется вход. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>Бесплатно до 3 видео в день без аккаунта.</li>
+<li>Качество видео до 1080p, длительность до 10 секунд.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Можно попробовать без регистрации.</li>
+<li>Хорошее качество, понятный интерфейс.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Маленькая длительность видео.</li>
+<li>При высокой нагрузке очередь.</li>
+</ul><div class="meta">База знаний: генеративная модель, база знаний не применима</div></div></div>
+<h3>ПРЕЗЕНТАЦИИ</h3>
+<div class="service-card extra"><div class="card-header"><span class="card-num">Д7</span><span class="card-name">PresentSimple (российский)</span></div>
+<div class="card-body"><p>🔗 presentsimple.ru (<a href="https://presentsimple.ru" target="_blank" rel="noopener">https://presentsimple.ru</a>)</p>
+<p><span class="tag tag-yes">Нужна (можно через почту)</span>. <span class="tag tag-vpn">VPN не нужен</span>.</p>
+<h4 class="limits">Лимиты</h4>
+<ul><li>После регистрации даётся 7 000 знаков текста бесплатно (хватает на ~7 слайдов).</li>
+<li>Можно создавать презентации по описанию темы.</li>
+</ul><h4 class="pros">Плюсы</h4>
+<ul><li>Полностью на русском, понимает сложные запросы.</li>
+<li>Экспорт в PowerPoint и PDF.</li>
+<li>Без привязки к зарубежным сервисам.</li>
+</ul><h4 class="cons">Минусы</h4>
+<ul><li>Бесплатный лимит небольшой, дальше платно.</li>
+<li>Шаблоны дизайна скромнее, чем у Gamma.</li>
+</ul><div class="meta">База знаний: генеративная модель (презентации), база знаний не применима</div></div></div>
+<h3>АГРЕГАТОРЫ</h3>
+<h3>ГДЕ СМОТРЕТЬ, КТО СЕЙЧАС ЛУЧШИЙ (ЛИДЕРБОРДЫ)</h3>
+<p>Чтобы не гадать, какая модель сильнее на сегодня, есть публичные рейтинги:</p>
+<ul><li>lmarena.ai/leaderboard (<a href="https://lmarena.ai/leaderboard" target="_blank" rel="noopener">https://lmarena.ai/leaderboard</a>) — краудсорс-голосование (Elo) по чат-моделям.</li>
+<li>artificialanalysis.ai (<a href="https://artificialanalysis.ai" target="_blank" rel="noopener">https://artificialanalysis.ai</a>) — независимые замеры «интеллекта» и скорости.</li>
+<li>openrouter.ai/rankings (<a href="https://openrouter.ai/rankings" target="_blank" rel="noopener">https://openrouter.ai/rankings</a>) — что реально чаще используют разработчики.</li>
+<li>chatbot-arena-leaderboard (<a href="https://huggingface.co/spaces/lmarena-ai/chatbot-arena-leaderboard" target="_blank" rel="noopener">https://huggingface.co/spaces/lmarena-ai/chatbot-arena-leaderboard</a>) — классическая арена на HuggingFace.</li>
+<li>open_llm_leaderboard (<a href="https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard" target="_blank" rel="noopener">https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard</a>) — оценки открытых моделей.</li>
+</ul><h3>СВОДНАЯ ТАБЛИЦА: БЕЗ РЕГИСТРАЦИИ</h3>
+<div class="table-wrap"><table>
+<tr><th>#</th><th>Сервис</th><th>Категория</th><th>VPN</th><th>База знаний</th></tr>
+<tr><td>1</td><td><a href="https://lmarena.ai" target="_blank" rel="noopener">LMArena</a></td><td>Текст (40+ моделей)</td><td>Нет</td><td>зависит от модели</td></tr>
+<tr><td>2</td><td><a href="https://copilot.microsoft.com" target="_blank" rel="noopener">Copilot (Microsoft)</a></td><td>Текст (GPT‑5.1)</td><td>Нет</td><td>окт. 2023 (GPT-4o)</td></tr>
+<tr><td>3</td><td><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini (анонимно)</a></td><td>Текст</td><td>Часто да</td><td>янв. 2025</td></tr>
+<tr><td>4</td><td><a href="https://chat.mistral.ai" target="_blank" rel="noopener">Mistral Le Chat</a></td><td>Текст</td><td>Нет</td><td>окт. 2024</td></tr>
+<tr><td>5</td><td><a href="https://www.perplexity.ai" target="_blank" rel="noopener">Perplexity</a></td><td>Поиск + текст</td><td>Нет</td><td>real-time</td></tr>
+<tr><td>6</td><td><a href="https://x.com/i/grok" target="_blank" rel="noopener">Grok</a></td><td>Текст</td><td>Иногда</td><td>real-time (X)</td></tr>
+<tr><td>7</td><td><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT (анонимно)</a></td><td>Текст</td><td>Иногда</td><td>окт. 2023 (GPT-4o)</td></tr>
+<tr><td>8</td><td><a href="https://kimi.moonshot.cn" target="_blank" rel="noopener">Kimi</a></td><td>Текст (большой контекст)</td><td>Иногда</td><td>апр. 2025</td></tr>
+<tr><td>9</td><td><a href="https://pi.ai" target="_blank" rel="noopener">Pi</a></td><td>Текст/собеседник</td><td>Нет</td><td>не раскрыта</td></tr>
+<tr><td>10</td><td><a href="https://chatgpt.com" target="_blank" rel="noopener">g4f / Pollinations / freegpt</a></td><td>Агрегаторы моделей</td><td>Обычно нет</td><td>зависит от модели</td></tr>
+<tr><td>11</td><td>P25</td></tr>
+<tr><td>12</td><td><a href="https://runwayml.com" target="_blank" rel="noopener">Runway (Gen‑4)</a></td><td>Видео/изображения</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>13</td><td><a href="https://pollinations.ai" target="_blank" rel="noopener">Pollinations</a></td><td>Изображения/видео (API)</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>14</td><td><a href="https://vheer.com" target="_blank" rel="noopener">Vheer</a></td><td>Изображения (без вотермарки)</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>15</td><td><a href="https://kandinsky-ai.ru" target="_blank" rel="noopener">Kandinsky</a></td><td>Изображения/видео</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>16</td><td><a href="https://ttsmp3.com" target="_blank" rel="noopener">ttsmp3 / FakeYou</a></td><td>Голос</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>17</td><td><a href="https://huggingface.co/chat" target="_blank" rel="noopener">HuggingChat</a></td><td>Текст (открытые модели)</td><td>Нет</td><td>зависит от модели</td></tr>
+<tr><td>18</td><td><a href="https://meta.ai" target="_blank" rel="noopener">Meta AI</a></td><td>Текст (Llama 4)</td><td>Да (VPN)</td><td>авг. 2024 (Llama 4)</td></tr>
+<tr><td>19</td><td><a href="https://www.phind.com" target="_blank" rel="noopener">Phind</a></td><td>Текст/код</td><td>Нет</td><td>real-time</td></tr>
+<tr><td>20</td><td><a href="https://goblin.ai" target="_blank" rel="noopener">Goblin AI</a></td><td>Изображения</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>21</td><td><a href="https://seedance.com" target="_blank" rel="noopener">Seedance</a></td><td>Видео</td><td>Нет</td><td>генеративная</td></tr>
+</table></div>
+<h3>СВОДНАЯ ТАБЛИЦА: С РЕГИСТРАЦИЕЙ</h3>
+<div class="table-wrap"><table>
+<tr><th>#</th><th>Сервис</th><th>Категория</th><th>Регистрация</th><th>VPN</th><th>База знаний</th></tr>
+<tr><td>1</td><td><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a></td><td>Текст/универсал</td><td>OpenAI (номер)</td><td>Иногда</td><td>дек. 2025 (GPT-5.5)</td></tr>
+<tr><td>2</td><td><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a></td><td>Текст/универсал</td><td>Anthropic</td><td>Обычно да</td><td>янв. 2026</td></tr>
+<tr><td>3</td><td><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a></td><td>Текст/мультимодал</td><td>Google</td><td>Часто да</td><td>янв. 2025</td></tr>
+<tr><td>4</td><td><a href="https://chat.deepseek.com" target="_blank" rel="noopener">DeepSeek</a></td><td>Текст/код</td><td>Google/почта</td><td>Обычно нет</td><td>апр. 2026</td></tr>
+<tr><td>5</td><td><a href="https://poe.com" target="_blank" rel="noopener">Poe</a></td><td>Много моделей</td><td>email/соцсети</td><td>Нет</td><td>зависит от модели</td></tr>
+<tr><td>6</td><td><a href="https://lobechat.com" target="_blank" rel="noopener">LobeChat</a></td><td>Много моделей</td><td>Аккаунт</td><td>Нет</td><td>зависит от модели</td></tr>
+<tr><td>7</td><td><a href="https://gigachat.ai" target="_blank" rel="noopener">GigaChat</a></td><td>Текст + картинки</td><td>Сбер ID</td><td>Нет</td><td>не раскрыта</td></tr>
+<tr><td>8</td><td><a href="https://character.ai" target="_blank" rel="noopener">Character.AI</a></td><td>Ролевые диалоги</td><td>Аккаунт</td><td>Нет</td><td>ролевая</td></tr>
+<tr><td>9</td><td><a href="https://www.bing.com/images/create" target="_blank" rel="noopener">Bing / Designer</a></td><td>Изображения</td><td>Microsoft</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>10</td><td><a href="https://leonardo.ai" target="_blank" rel="noopener">Leonardo.Ai</a></td><td>Изображения/видео</td><td>email/Google</td><td>Обычно нет</td><td>генеративная</td></tr>
+<tr><td>11</td><td><a href="https://www.adobe.com/products/firefly.html" target="_blank" rel="noopener">Adobe Firefly</a></td><td>Изображения/видео</td><td>Adobe ID</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>12</td><td><a href="https://pika.art" target="_blank" rel="noopener">Pika/Krea/PixVerse/Ideogram/Genmo</a></td><td>Видео/изображения</td><td>Аккаунт</td><td>Обычно нет</td><td>генеративные</td></tr>
+<tr><td>13</td><td><a href="https://shedevrum.ru" target="_blank" rel="noopener">Шедеврум</a></td><td>Изображения/видео</td><td>Яндекс ID</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>14</td><td><a href="https://suno.ai" target="_blank" rel="noopener">Suno / Udio</a></td><td>Музыка</td><td>Аккаунт</td><td>Иногда</td><td>генеративная (музыка)</td></tr>
+<tr><td>15</td><td><a href="https://elevenlabs.io" target="_blank" rel="noopener">ElevenLabs и др.</a></td><td>Голос</td><td>Аккаунт</td><td>Иногда</td><td>генеративная (голос)</td></tr>
+<tr><td>16</td><td><a href="https://gamma.app" target="_blank" rel="noopener">Gamma.app</a></td><td>Презентации</td><td>email/Google</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>17</td><td><a href="https://www.canva.com" target="_blank" rel="noopener">Canva AI</a></td><td>Дизайн</td><td>Аккаунт</td><td>Нет</td><td>генеративная</td></tr>
+<tr><td>18</td><td><a href="https://github.com/features/copilot" target="_blank" rel="noopener">GitHub Copilot</a></td><td>Код</td><td>GitHub</td><td>Нет</td><td>зависит от модели</td></tr>
+<tr><td>19</td><td><a href="https://www.atlassian.com/software/rovo" target="_blank" rel="noopener">Kiro / Rovo Dev</a></td><td>Код (IDE-агенты)</td><td>Аккаунт</td><td>Нет</td><td>зависит от модели</td></tr>
+<tr><td>20</td><td><a href="https://codeium.com" target="_blank" rel="noopener">Codeium (Windsurf)</a></td><td>Код</td><td>email/Google</td><td>Нет</td><td>зависит от модели</td></tr>
+<tr><td>21</td><td><a href="https://openrouter.ai" target="_blank" rel="noopener">API-шлюзы (Groq, OpenRouter и др.)</a></td><td>API</td><td>Чаще нужна</td><td>Обычно нет</td><td>зависит от модели</td></tr>
+<tr><td>22</td><td><a href="https://notebooklm.google.com" target="_blank" rel="noopener">NotebookLM</a></td><td>Текст/документы</td><td>Google</td><td>Часто да</td><td>янв. 2025</td></tr>
+<tr><td>23</td><td><a href="https://chat.qwen.ai" target="_blank" rel="noopener">Qwen Chat</a></td><td>Текст/код</td><td>Почта</td><td>Обычно нет</td><td>янв. 2026</td></tr>
+<tr><td>24</td><td><a href="https://heck.ai" target="_blank" rel="noopener">heck.ai / uncloseai</a></td><td>Агрегаторы (чат)</td><td>Чаще нет</td><td>Обычно нет</td><td>зависит от модели</td></tr>
+<tr><td>25</td><td><a href="https://www.seaart.ai" target="_blank" rel="noopener">SeaArt.AI</a></td><td>Изображения</td><td>email/Google</td><td>Обычно нет</td><td>генеративная</td></tr>
+<tr><td>26</td><td><a href="https://dreamina.ai" target="_blank" rel="noopener">Dreamina</a></td><td>Видео</td><td>ByteDance</td><td>Обычно нет</td><td>генеративная</td></tr>
+</table></div>
+<h3>КОРОТКО: ЧТО ВЫБРАТЬ</h3>
+<ul><li>Начать прямо сейчас, без аккаунта: LMArena (сравнить топ-модели), Copilot (свежая GPT‑5.1 бесплатно), Perplexity (ресёрч со ссылками), HuggingChat (открытые модели), Meta AI (Llama 4), Phind (поиск по коду и техдокументации), Pollinations / Vheer (картинки), Seedance (видео).</li>
+<li>По-русски и без VPN: YandexGPT/Алиса, GigaChat, Kandinsky, Шедеврум.</li>
+<li>Максимальная мощь бесплатно (с аккаунтом): Claude Sonnet 4.5 (силён в коде и рассуждениях), Gemini 3 (мультимодальность и Nano Banana), DeepSeek V3.2 (открытость и большой контекст), ChatGPT (GPT‑5.x), Qwen Chat (сильные открытые модели).</li>
+<li>Картинки/видео: Runway и Pollinations без регистрации; Leonardo.Ai, Bing, Dreamina, SeaArt.AI — с аккаунтом.</li>
+<li>Музыка/голос: Suno/Udio для песен, ElevenLabs для озвучки.</li>
+<li>Для разработчиков: Groq и OpenRouter (API), Copilot/Codeium (в IDE), Rovo Dev Agents (щедрая бета с Claude Sonnet 4), Phind (поиск по коду).</li>
+<li>Для работы с документами и исследованиями: NotebookLM (Google) и Qwen Chat — для анализа больших текстов.</li>
+<li>Российским пользователям без VPN пригодятся GigaChat, Kandinsky, Шедеврум и Алиса.</li>
+</ul><h3>ВАЖНО</h3>
+<p>Вся информация о лимитах собрана по состоянию на момент обрезания знаний каждой модели (см. карточки). Нейросети обновляются очень быстро, тарифы и наборы моделей меняются буквально еженедельно — особенно в категории агрегаторов и бесплатных шлюзов.</p>
+<p>И общее предупреждение по безопасности: считайте, что всё, что вы вводите в бесплатные сервисы (промпты, файлы, личные данные), может логироваться и храниться. Не отправляйте конфиденциальное туда, оператору чего вы не доверяете, и не стройте продакшен-процессы на бесплатных шлюзах без запасного плана.</p>
+
+<div class="note">
+<p><strong>Важно.</strong> Вся информация собрана по состоянию на момент обрезания знаний каждой модели (см. карточки). Нейросети обновляются очень быстро — тарифы и модели меняются еженедельно. Перед ответственной работой сверьтесь с официальными сайтами.</p>
+<p style="margin-top:8px">Не отправляйте конфиденциальные данные в бесплатные сервисы, если не доверяете оператору. Не стройте продакшен-процессы на бесплатных шлюзах без запасного плана.</p>
+</div>
+
+</div>
+</body>
+</html>
